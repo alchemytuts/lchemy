@@ -1,8 +1,8 @@
 {
-  "versionCode": 2,
-  "versionName": "1.0.1",
+  "versionCode": 3,
+  "versionName": "1.0.2",
   "apkUrl": "https://github.com/alchemytuts/lchemy/releases/download/latest/LChemy-latest.apk",
-  "sha256": "b3ed80e332c8c86165c76764b4836c3022c89cb09ccf27df9c0194b0cc3272d7",
-  "notes": "Version 1.0.1 update.",
+  "sha256": "ca2ac2a8bd840409fbf775502eb1e9c82b828312adff6f22be9dc87e45b1f092",
+  "notes": "Version 1.0.2 update.",
   "forceUpdate": true
 }
